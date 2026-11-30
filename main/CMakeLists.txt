@@ -1,0 +1,22 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "gfx.c"
+        "board_hw.c"
+        "wifi_portal.c"
+        "rf_sdr.c"
+        "acoustic_modem.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        driver
+        esp_lcd
+        esp_wifi
+        esp_event
+        esp_netif
+        esp_http_server
+        nvs_flash
+        esp_timer
+        esp_psram
+        ieee802154
+        esp_adc
+)
